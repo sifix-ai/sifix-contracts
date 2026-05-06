@@ -1,10 +1,20 @@
-node_modules/
-artifacts/
+# Compiler files
 cache/
-typechain-types/
+out/
+
+# Commonly ignored directories
+.logs/
+.ignore/
+
+# Ignores development broadcast logs
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# Docs
+docs/
+
+# Dotenv file
 .env
-.env.local
-*.log
-.DS_Store
-coverage/
-coverage.json
+.env.*
+!.env.example
