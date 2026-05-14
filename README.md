@@ -15,7 +15,8 @@ On-chain reputation system that stores threat reports from SIFIX agents.
 - Immutable audit trail
 
 **Deployed:**
-- 0G Testnet: `0x544a39149d5169E4e1bDf7F8492804224CB70152`
+- 0G Galileo Testnet: `0xBBa8b030D80113e50271a2bbEeDBE109D9f1C42e`
+- Deploy tx: `0x58114b276669a212783433453e6d7491c4ceb06d187dca9064fd0400e87a3473` (contract creation, no report events)
 
 ## Setup
 
@@ -35,8 +36,13 @@ pnpm test
 # Configure .env
 cp .env.example .env
 
-# Deploy to 0G testnet
-pnpm hardhat run scripts/deploy.ts --network zerog-testnet
+# Production deploy workflow (preferred)
+forge create src/SifixReputation.sol:SifixReputation \
+  --rpc-url https://evmrpc-testnet.0g.ai \
+  --private-key $PRIVATE_KEY
+
+# Legacy repo script still present
+npm run deploy:testnet
 ```
 
 ## Contract Interface
