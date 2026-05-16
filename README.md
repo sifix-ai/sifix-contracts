@@ -1,6 +1,6 @@
 # SIFIX Contracts
 
-Smart contracts for SIFIX reputation system on 0G Chain.
+Smart contracts for SIFIX on-chain reporting, reputation, and transparent security state on 0G Chain.
 
 ## Contracts
 
